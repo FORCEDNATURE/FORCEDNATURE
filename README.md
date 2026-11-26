@@ -29,7 +29,7 @@
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/c7d718e4-49b6-41aa-a5a9-be7223c55776" align="right" hspace="25"/>
 </picture>
         ㅤ<br>
-    ︶   [ata](https://asspancakes.atabook.org) [guns](https://guns.lol/forcednature) [straw](https://anangelsdesire.straw.page)
+    ︶   [ATA](https://asspancakes.atabook.org) [GUNZ](https://guns.lol/forcednature) [STRAW](https://anangelsdesire.straw.page)
                 ㅤ<br>
                 ㅤ<br>
                 ㅤ<br>
