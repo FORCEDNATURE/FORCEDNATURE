@@ -23,7 +23,7 @@
         THEYㅤITㅤITS
                 ㅤ<br>
         ㅤ<br>
-    C+H ENCㅤ.ㅤNEUSHIP + NEUFIC   
+    C+H ENCㅤ.ㅤPEACEFIC   
         ㅤ<br>
         <picture>
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/c7d718e4-49b6-41aa-a5a9-be7223c55776" align="right" hspace="25"/>
